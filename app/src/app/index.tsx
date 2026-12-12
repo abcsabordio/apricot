@@ -40,7 +40,7 @@ export default function Index() {
   return (
     <View style={styles.container}>
       <Text style={styles.name}>Wallet</Text>
-      <Text style={styles.total}>{total}</Text>
+      <Text style={styles.total}>{total.toLocaleString()}</Text>
       <TextInput
         style={styles.input}
         placeholder="Enter amount"
